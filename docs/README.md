@@ -101,3 +101,7 @@
 * | d078c8d L-03: Docs added
 |/
 * 8ba9aeb L-03: Circle and square added
+
+# Тесты
+ - Находятся в файлах test_<shape>.py
+ - Чтобы запустить тесты в терминале пишем "python -m unittest test_<shape>.py" 
